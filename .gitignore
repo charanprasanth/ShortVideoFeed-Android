@@ -1,0 +1,28 @@
+# Build outputs
+/build/
+/app/build/
+
+# Gradle cache
+/.gradle/
+/gradle/wrapper/gradle-wrapper.jar
+
+# Kotlin daemon sessions
+/.kotlin/
+
+# Local machine config (SDK path)
+local.properties
+
+# Android Studio — user-specific files
+*.iml
+.idea/
+.idea/workspace.xml
+.idea/caches/
+.idea/deploymentTargetSelector.xml
+.idea/studiobot.xml
+.idea/migrations.xml
+
+# Heap dumps
+*.hprof
+
+# macOS
+.DS_Store
